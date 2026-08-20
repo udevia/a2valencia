@@ -1,0 +1,55 @@
+[
+  {
+    "titulo": "a2 Administrativo Configurable",
+    "slug": "a2-administrativo-configurable",
+    "codigo_sku": "A2-ADM-001",
+    "descripcion_corta": "La herramienta más completa para administrar tu negocio.",
+    "descripcion_detallada": "a2 Administrativo Configurable permite el control total de ventas, inventarios, compras, cuentas por cobrar y pagar. Ideal para todo tipo de empresa pequeña o mediana.",
+    "especificaciones": {
+      "módulos": [
+        "Ventas",
+        "Compras",
+        "Inventario",
+        "Bancos"
+      ],
+      "licencia": "Anual"
+    },
+    "imagen_url_origen": "https://a2.com.ve/wp-content/uploads/a2-logo-top.png",
+    "es_digital": true,
+    "imagen_principal": "/uploads/a2-oficial/a2-administrativo-configurable.png",
+    "es_oficial_a2": true,
+    "origen_url_a2": "https://a2.com.ve"
+  },
+  {
+    "titulo": "a2 Punto de Venta",
+    "slug": "a2-punto-de-venta",
+    "codigo_sku": "A2-POS-002",
+    "descripcion_corta": "Sistema de facturación rápido y seguro.",
+    "descripcion_detallada": "Diseñado para manejar un alto volumen de transacciones de manera ágil. Compatible con impresoras fiscales, lectores de código de barras y gavetas de dinero.",
+    "especificaciones": {
+      "compatibilidad": "Impresoras Fiscales",
+      "touch": "Sí"
+    },
+    "imagen_url_origen": "https://a2.com.ve/wp-content/uploads/a2-logo-top.png",
+    "es_digital": true,
+    "imagen_principal": "/uploads/a2-oficial/a2-punto-de-venta.png",
+    "es_oficial_a2": true,
+    "origen_url_a2": "https://a2.com.ve"
+  },
+  {
+    "titulo": "a2 Contabilidad",
+    "slug": "a2-contabilidad",
+    "codigo_sku": "A2-CON-003",
+    "descripcion_corta": "Control contable automatizado y preciso.",
+    "descripcion_detallada": "Maneja el plan de cuentas, comprobantes, balances y estados financieros integrándose perfectamente con el módulo Administrativo.",
+    "especificaciones": {
+      "integración": "Administrativo",
+      "reportes": "Múltiples formatos"
+    },
+    "imagen_url_origen": "https://a2.com.ve/wp-content/uploads/a2-logo-top.png",
+    "es_digital": true,
+    "imagen_principal": "/uploads/a2-oficial/a2-contabilidad.png",
+    "es_oficial_a2": true,
+    "origen_url_a2": "https://a2.com.ve"
+  }
+]
