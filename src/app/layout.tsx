@@ -8,8 +8,8 @@ import Footer from "@/components/Footer";
 const outfit = Outfit({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "a2 Valencia | Software y Desarrollo",
-  description: "Distribuidores oficiales de a2 Softway y Desarrollo de Software",
+  title: "A2 Valencia | Soluciones Tecnológicas Integrales",
+  description: "Partner oficial a2 Softway, Desarrollo Web y Software Propio. Ventas, licenciamiento, soporte e implementación.",
 };
 
 export default function RootLayout({

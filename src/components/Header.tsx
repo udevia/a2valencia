@@ -7,8 +7,9 @@ import { Menu, X, ShoppingBag } from 'lucide-react';
 
 const navLinks = [
   { href: '/', label: 'Inicio' },
-  { href: '/tienda', label: 'Tienda' },
-  { href: '/checkout', label: 'Checkout' },
+  { href: '/partner-a2', label: 'Partner a2' },
+  { href: '/servicios-web', label: 'Servicios Web' },
+  { href: '/soluciones-propias', label: 'Soluciones Propias' },
 ];
 
 export default function Header() {
@@ -45,9 +46,9 @@ export default function Header() {
               </Link>
             );
           })}
-          <Link href="/tienda" className="btn-primary ml-3 !py-2 !px-5 !text-sm">
+          <Link href="/partner-a2" className="btn-primary ml-3 !py-2 !px-5 !text-sm">
             <ShoppingBag className="h-4 w-4" />
-            Catálogo
+            Catálogo a2
           </Link>
         </nav>
 
@@ -75,12 +76,12 @@ export default function Header() {
               </Link>
             ))}
             <Link
-              href="/tienda"
+              href="/partner-a2"
               onClick={() => setMobileOpen(false)}
               className="btn-primary mt-2 !text-sm"
             >
               <ShoppingBag className="h-4 w-4" />
-              Ver Catálogo
+              Ver Catálogo a2
             </Link>
           </nav>
         </div>
